@@ -1,0 +1,1 @@
+The Python Quiz Application is a console-based program developed using core Python. The application reads multiple-choice questions from an external file, displays them to the user one by one, evaluates the responses, and displays the final score at the end. This project demonstrates the use of file handling, functions, loops, and basic error handling in Python.
