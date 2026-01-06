@@ -1,0 +1,5 @@
+What is the capital of India?|Mumbai|Delhi|Chennai|Kolkata|2
+Which keyword is used to define a function in Python?|func|def|function|define|2
+Which planet is known as the Red Planet?|Earth|Mars|Jupiter|Venus|2
+Which is the largest ocean in the world?|Indian Ocean|Atlantic Ocean|Arctic Ocean|Pacific Ocean|4
+Who wrote the Indian national anthem?|Rabindranath Tagore|Bankim Chandra Chatterjee|Sarojini Naidu|Subhash Chandra Bose|1
